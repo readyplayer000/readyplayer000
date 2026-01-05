@@ -8,3 +8,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-01-02 09:05:13] - feat: initialize learning log for edge AI deployment
 - Initialized developer log for studying edge AI deployment.
 
+## [2026-01-05 13:51:55] - feat: add reference implementation for OpenCV frame ingestion
+- Created a reference implementation and helper functions for OpenCV frame ingestion.
+
