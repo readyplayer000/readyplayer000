@@ -11,3 +11,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-01-05 13:51:55] - feat: add reference implementation for OpenCV frame ingestion
 - Created a reference implementation and helper functions for OpenCV frame ingestion.
 
+## [2026-01-06 21:21:06] - feat: initialize learning log for stateful full-stack apps
+- Initialized developer log for studying stateful full-stack apps.
+
