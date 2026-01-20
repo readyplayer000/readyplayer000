@@ -35,3 +35,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-01-19 12:47:35] - docs: add comprehensive study notes for React state management
 - Wrote detailed notes summarizing key algorithms and performance metrics for React state management.
 
+## [2026-01-20 11:32:31] - feat: initialize learning log for transformer architectures
+- Initialized developer log for studying transformer architectures.
+
