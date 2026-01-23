@@ -53,3 +53,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-01-22 21:41:21] - refactor: update layout for LangChain orchestration asset files
 - Reorganized directory structure and updated absolute asset paths for LangChain orchestration.
 
+## [2026-01-23 17:49:59] - docs: update skills list with TensorFlow
+- Added TensorFlow and related libraries to the core technical skill set.
+
