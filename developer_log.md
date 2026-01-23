@@ -56,3 +56,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-01-23 17:49:59] - docs: update skills list with TensorFlow
 - Added TensorFlow and related libraries to the core technical skill set.
 
+## [2026-01-23 17:58:00] - style: adjust layout alignment of profile badges
+- Re-aligned badges, icons, and links in the primary profile header.
+
