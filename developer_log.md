@@ -62,3 +62,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-01-26 10:48:34] - docs: add comprehensive study notes for FastAPI microservices
 - Wrote detailed notes summarizing key algorithms and performance metrics for FastAPI microservices.
 
+## [2026-01-26 21:08:08] - docs: add comprehensive study notes for React state management
+- Wrote detailed notes summarizing key algorithms and performance metrics for React state management.
+
