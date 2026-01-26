@@ -59,3 +59,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-01-23 17:58:00] - style: adjust layout alignment of profile badges
 - Re-aligned badges, icons, and links in the primary profile header.
 
+## [2026-01-26 10:48:34] - docs: add comprehensive study notes for FastAPI microservices
+- Wrote detailed notes summarizing key algorithms and performance metrics for FastAPI microservices.
+
