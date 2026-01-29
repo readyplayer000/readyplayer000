@@ -65,3 +65,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-01-26 21:08:08] - docs: add comprehensive study notes for React state management
 - Wrote detailed notes summarizing key algorithms and performance metrics for React state management.
 
+## [2026-01-29 14:28:57] - docs: update progress on AWS cloud infrastructure
+- Documented latest progress, key challenges, and code patterns learned in AWS cloud infrastructure.
+
