@@ -74,3 +74,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-01-30 10:45:40] - feat: initialize learning log for system design
 - Initialized developer log for studying system design.
 
+## [2026-02-01 19:31:13] - docs: add comprehensive study notes for LangChain orchestration
+- Wrote detailed notes summarizing key algorithms and performance metrics for LangChain orchestration.
+
