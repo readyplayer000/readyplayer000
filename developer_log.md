@@ -80,3 +80,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-02-02 15:12:06] - feat: add schema definitions for stateful full-stack apps
 - Drafted system schemas and data validation rules for stateful full-stack apps.
 
+## [2026-02-03 09:43:41] - refactor: optimize AWS cloud infrastructure log structure
+- Restructured log directory and markdown layout for AWS cloud infrastructure resources.
+
