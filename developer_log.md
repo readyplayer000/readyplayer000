@@ -92,3 +92,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-02-04 09:05:59] - refactor: optimize FastAPI microservices log structure
 - Restructured log directory and markdown layout for FastAPI microservices resources.
 
+## [2026-02-04 17:06:03] - docs: add notes on transformer architectures best practices
+- Compiled a summary of industry best practices and design patterns for transformer architectures.
+
