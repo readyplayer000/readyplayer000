@@ -98,3 +98,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-02-04 19:34:53] - style: improve markdown spacing for React state management
 - Tuned formatting, padding, and text alignment in the React state management log section.
 
+## [2026-02-06 16:18:27] - docs: update skills list with AWS CLI
+- Added AWS CLI and related libraries to the core technical skill set.
+
