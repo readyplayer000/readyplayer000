@@ -104,3 +104,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-02-06 20:46:50] - feat: initialize learning log for LangChain orchestration
 - Initialized developer log for studying LangChain orchestration.
 
+## [2026-02-07 09:37:30] - docs: add comprehensive study notes for FastAPI microservices
+- Wrote detailed notes summarizing key algorithms and performance metrics for FastAPI microservices.
+
