@@ -110,3 +110,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-02-09 18:04:43] - refactor: clean up Deep Learning models documentation syntax
 - Cleaned up styling, corrected markdown links, and formatted code blocks in Deep Learning models logs.
 
+## [2026-02-10 18:05:26] - docs: add comprehensive study notes for edge AI deployment
+- Wrote detailed notes summarizing key algorithms and performance metrics for edge AI deployment.
+
