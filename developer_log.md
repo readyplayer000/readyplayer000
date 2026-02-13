@@ -119,3 +119,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-02-12 12:16:25] - feat: initialize learning log for Deep Learning models
 - Initialized developer log for studying Deep Learning models.
 
+## [2026-02-13 14:56:04] - refactor: clean up time-series forecasting documentation syntax
+- Cleaned up styling, corrected markdown links, and formatted code blocks in time-series forecasting logs.
+
