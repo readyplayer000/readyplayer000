@@ -149,3 +149,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-02-20 15:39:47] - feat: add reference implementation for transformer architectures
 - Created a reference implementation and helper functions for transformer architectures.
 
+## [2026-02-24 14:50:59] - refactor: optimize time-series forecasting log structure
+- Restructured log directory and markdown layout for time-series forecasting resources.
+
