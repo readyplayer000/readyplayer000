@@ -170,3 +170,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-02-28 15:38:32] - docs: update progress on edge AI deployment
 - Documented latest progress, key challenges, and code patterns learned in edge AI deployment.
 
+## [2026-02-28 18:27:22] - docs: add notes on stateful full-stack apps best practices
+- Compiled a summary of industry best practices and design patterns for stateful full-stack apps.
+
