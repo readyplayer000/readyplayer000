@@ -164,3 +164,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-02-27 19:53:34] - docs: update progress on Deep Learning models
 - Documented latest progress, key challenges, and code patterns learned in Deep Learning models.
 
+## [2026-02-28 13:02:06] - feat: add reference implementation for time-series forecasting
+- Created a reference implementation and helper functions for time-series forecasting.
+
