@@ -179,3 +179,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-02 15:20:25] - feat: add schema definitions for SQL database schemas
 - Drafted system schemas and data validation rules for SQL database schemas.
 
+## [2026-03-02 17:19:42] - docs: add notes on LangChain orchestration best practices
+- Compiled a summary of industry best practices and design patterns for LangChain orchestration.
+
