@@ -185,3 +185,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-02 20:18:35] - docs: add comprehensive study notes for transformer architectures
 - Wrote detailed notes summarizing key algorithms and performance metrics for transformer architectures.
 
+## [2026-03-03 21:37:38] - docs: update skills list with React
+- Added React and related libraries to the core technical skill set.
+
