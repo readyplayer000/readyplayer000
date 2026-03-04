@@ -188,3 +188,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-03 21:37:38] - docs: update skills list with React
 - Added React and related libraries to the core technical skill set.
 
+## [2026-03-04 21:57:50] - docs: update progress on time-series forecasting
+- Documented latest progress, key challenges, and code patterns learned in time-series forecasting.
+
