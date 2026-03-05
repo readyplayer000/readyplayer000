@@ -194,3 +194,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-05 10:52:48] - feat: add reference implementation for FastAPI microservices
 - Created a reference implementation and helper functions for FastAPI microservices.
 
+## [2026-03-05 12:43:19] - feat: add schema definitions for LangChain orchestration
+- Drafted system schemas and data validation rules for LangChain orchestration.
+
