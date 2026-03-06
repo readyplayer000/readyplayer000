@@ -203,3 +203,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-06 18:12:45] - refactor: optimize FastAPI microservices log structure
 - Restructured log directory and markdown layout for FastAPI microservices resources.
 
+## [2026-03-06 20:24:31] - docs: add comprehensive study notes for AWS cloud infrastructure
+- Wrote detailed notes summarizing key algorithms and performance metrics for AWS cloud infrastructure.
+
