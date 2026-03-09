@@ -209,3 +209,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-09 15:53:58] - docs: add notes on OpenCV frame ingestion best practices
 - Compiled a summary of industry best practices and design patterns for OpenCV frame ingestion.
 
+## [2026-03-09 16:39:52] - docs: add notes on transformer architectures best practices
+- Compiled a summary of industry best practices and design patterns for transformer architectures.
+
