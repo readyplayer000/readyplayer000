@@ -215,3 +215,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-09 18:20:48] - refactor: update layout for Docker containerization asset files
 - Reorganized directory structure and updated absolute asset paths for Docker containerization.
 
+## [2026-03-09 20:57:32] - feat: initialize learning log for OpenCV frame ingestion
+- Initialized developer log for studying OpenCV frame ingestion.
+
