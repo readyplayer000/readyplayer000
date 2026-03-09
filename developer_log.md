@@ -212,3 +212,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-09 16:39:52] - docs: add notes on transformer architectures best practices
 - Compiled a summary of industry best practices and design patterns for transformer architectures.
 
+## [2026-03-09 18:20:48] - refactor: update layout for Docker containerization asset files
+- Reorganized directory structure and updated absolute asset paths for Docker containerization.
+
