@@ -233,3 +233,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-14 21:24:54] - feat: add schema definitions for Computer Vision pipelines
 - Drafted system schemas and data validation rules for Computer Vision pipelines.
 
+## [2026-03-16 11:53:29] - style: improve markdown spacing for system design
+- Tuned formatting, padding, and text alignment in the system design log section.
+
