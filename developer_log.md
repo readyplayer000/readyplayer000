@@ -251,3 +251,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-18 15:16:53] - docs: add notes on FastAPI microservices best practices
 - Compiled a summary of industry best practices and design patterns for FastAPI microservices.
 
+## [2026-03-18 20:34:03] - docs: add comprehensive study notes for AWS cloud infrastructure
+- Wrote detailed notes summarizing key algorithms and performance metrics for AWS cloud infrastructure.
+
