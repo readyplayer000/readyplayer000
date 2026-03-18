@@ -248,3 +248,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-18 14:14:41] - style: improve markdown spacing for transformer architectures
 - Tuned formatting, padding, and text alignment in the transformer architectures log section.
 
+## [2026-03-18 15:16:53] - docs: add notes on FastAPI microservices best practices
+- Compiled a summary of industry best practices and design patterns for FastAPI microservices.
+
