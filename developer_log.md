@@ -245,3 +245,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-18 10:30:01] - feat: initialize learning log for convolutional neural networks
 - Initialized developer log for studying convolutional neural networks.
 
+## [2026-03-18 14:14:41] - style: improve markdown spacing for transformer architectures
+- Tuned formatting, padding, and text alignment in the transformer architectures log section.
+
