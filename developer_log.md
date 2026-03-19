@@ -254,3 +254,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-18 20:34:03] - docs: add comprehensive study notes for AWS cloud infrastructure
 - Wrote detailed notes summarizing key algorithms and performance metrics for AWS cloud infrastructure.
 
+## [2026-03-19 11:38:38] - refactor: optimize time-series forecasting log structure
+- Restructured log directory and markdown layout for time-series forecasting resources.
+
