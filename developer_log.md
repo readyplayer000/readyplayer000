@@ -263,3 +263,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-20 10:37:44] - docs: update README with transformer architectures project details
 - Updated profile repository to show new project achievements in transformer architectures.
 
+## [2026-03-20 19:15:06] - refactor: update layout for convolutional neural networks asset files
+- Reorganized directory structure and updated absolute asset paths for convolutional neural networks.
+
