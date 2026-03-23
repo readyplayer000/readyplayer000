@@ -266,3 +266,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-20 19:15:06] - refactor: update layout for convolutional neural networks asset files
 - Reorganized directory structure and updated absolute asset paths for convolutional neural networks.
 
+## [2026-03-23 14:00:54] - docs: update skills list with FastAPI
+- Added FastAPI and related libraries to the core technical skill set.
+
