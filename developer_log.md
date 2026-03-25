@@ -269,3 +269,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-23 14:00:54] - docs: update skills list with FastAPI
 - Added FastAPI and related libraries to the core technical skill set.
 
+## [2026-03-25 11:46:33] - style: adjust layout alignment of profile badges
+- Re-aligned badges, icons, and links in the primary profile header.
+
