@@ -275,3 +275,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-25 20:09:27] - refactor: clean up React state management documentation syntax
 - Cleaned up styling, corrected markdown links, and formatted code blocks in React state management logs.
 
+## [2026-03-26 10:17:56] - docs: update README with Computer Vision pipelines project details
+- Updated profile repository to show new project achievements in Computer Vision pipelines.
+
