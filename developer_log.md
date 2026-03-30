@@ -290,3 +290,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-30 15:31:35] - feat: add reference implementation for React state management
 - Created a reference implementation and helper functions for React state management.
 
+## [2026-03-30 21:15:44] - docs: add comprehensive study notes for stateful full-stack apps
+- Wrote detailed notes summarizing key algorithms and performance metrics for stateful full-stack apps.
+
