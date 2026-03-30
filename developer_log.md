@@ -284,3 +284,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-26 16:36:39] - docs: update README with stateful full-stack apps project details
 - Updated profile repository to show new project achievements in stateful full-stack apps.
 
+## [2026-03-30 10:15:46] - docs: update skills list with PyTorch
+- Added PyTorch and related libraries to the core technical skill set.
+
