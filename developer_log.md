@@ -293,3 +293,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-30 21:15:44] - docs: add comprehensive study notes for stateful full-stack apps
 - Wrote detailed notes summarizing key algorithms and performance metrics for stateful full-stack apps.
 
+## [2026-03-31 20:35:21] - docs: update skills list with LangChain
+- Added LangChain and related libraries to the core technical skill set.
+
