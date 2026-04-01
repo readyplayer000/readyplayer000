@@ -296,3 +296,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-03-31 20:35:21] - docs: update skills list with LangChain
 - Added LangChain and related libraries to the core technical skill set.
 
+## [2026-04-01 12:20:07] - docs: add notes on AWS cloud infrastructure best practices
+- Compiled a summary of industry best practices and design patterns for AWS cloud infrastructure.
+
