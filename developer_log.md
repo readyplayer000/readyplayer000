@@ -299,3 +299,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-04-01 12:20:07] - docs: add notes on AWS cloud infrastructure best practices
 - Compiled a summary of industry best practices and design patterns for AWS cloud infrastructure.
 
+## [2026-04-03 21:33:38] - feat: initialize learning log for transformer architectures
+- Initialized developer log for studying transformer architectures.
+
