@@ -308,3 +308,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-04-06 11:17:02] - feat: initialize learning log for LangChain orchestration
 - Initialized developer log for studying LangChain orchestration.
 
+## [2026-04-07 11:03:16] - style: adjust layout alignment of profile badges
+- Re-aligned badges, icons, and links in the primary profile header.
+
