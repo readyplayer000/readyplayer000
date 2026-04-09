@@ -317,3 +317,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-04-09 18:14:49] - docs: update skills list with React
 - Added React and related libraries to the core technical skill set.
 
+## [2026-04-09 18:38:50] - feat: add schema definitions for time-series forecasting
+- Drafted system schemas and data validation rules for time-series forecasting.
+
