@@ -326,3 +326,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-04-10 20:06:48] - feat: initialize learning log for FastAPI microservices
 - Initialized developer log for studying FastAPI microservices.
 
+## [2026-04-13 13:45:18] - docs: update skills list with AWS CLI
+- Added AWS CLI and related libraries to the core technical skill set.
+
