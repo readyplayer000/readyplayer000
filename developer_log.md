@@ -341,3 +341,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-04-17 16:44:19] - docs: update progress on LangChain orchestration
 - Documented latest progress, key challenges, and code patterns learned in LangChain orchestration.
 
+## [2026-04-20 12:43:53] - refactor: update layout for Computer Vision pipelines asset files
+- Reorganized directory structure and updated absolute asset paths for Computer Vision pipelines.
+
