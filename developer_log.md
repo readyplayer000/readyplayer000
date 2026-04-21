@@ -344,3 +344,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-04-20 12:43:53] - refactor: update layout for Computer Vision pipelines asset files
 - Reorganized directory structure and updated absolute asset paths for Computer Vision pipelines.
 
+## [2026-04-21 11:30:33] - feat: add schema definitions for SQL database schemas
+- Drafted system schemas and data validation rules for SQL database schemas.
+
