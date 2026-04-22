@@ -350,3 +350,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-04-21 19:28:58] - style: adjust layout alignment of profile badges
 - Re-aligned badges, icons, and links in the primary profile header.
 
+## [2026-04-22 11:21:26] - docs: update skills list with TypeScript
+- Added TypeScript and related libraries to the core technical skill set.
+
