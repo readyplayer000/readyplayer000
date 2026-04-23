@@ -356,3 +356,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-04-22 20:31:18] - feat: initialize learning log for stateful full-stack apps
 - Initialized developer log for studying stateful full-stack apps.
 
+## [2026-04-23 09:12:33] - docs: update skills list with React
+- Added React and related libraries to the core technical skill set.
+
