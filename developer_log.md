@@ -365,3 +365,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-04-23 15:55:32] - feat: integrate React utility configurations
 - Configured local environment and setup files for React integration.
 
+## [2026-04-23 17:29:26] - feat: add reference implementation for OpenCV frame ingestion
+- Created a reference implementation and helper functions for OpenCV frame ingestion.
+
