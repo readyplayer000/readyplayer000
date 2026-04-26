@@ -374,3 +374,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-04-26 13:26:53] - docs: add notes on React state management best practices
 - Compiled a summary of industry best practices and design patterns for React state management.
 
+## [2026-04-26 13:32:45] - style: improve markdown spacing for transformer architectures
+- Tuned formatting, padding, and text alignment in the transformer architectures log section.
+
