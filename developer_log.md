@@ -371,3 +371,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-04-24 15:05:14] - style: improve markdown spacing for Docker containerization
 - Tuned formatting, padding, and text alignment in the Docker containerization log section.
 
+## [2026-04-26 13:26:53] - docs: add notes on React state management best practices
+- Compiled a summary of industry best practices and design patterns for React state management.
+
