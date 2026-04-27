@@ -380,3 +380,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-04-26 16:30:15] - feat: add schema definitions for stateful full-stack apps
 - Drafted system schemas and data validation rules for stateful full-stack apps.
 
+## [2026-04-27 20:19:53] - docs: update skills list with Docker
+- Added Docker and related libraries to the core technical skill set.
+
