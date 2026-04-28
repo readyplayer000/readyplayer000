@@ -383,3 +383,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-04-27 20:19:53] - docs: update skills list with Docker
 - Added Docker and related libraries to the core technical skill set.
 
+## [2026-04-28 14:35:48] - docs: update skills list with Git
+- Added Git and related libraries to the core technical skill set.
+
