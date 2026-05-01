@@ -386,3 +386,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-04-28 14:35:48] - docs: update skills list with Git
 - Added Git and related libraries to the core technical skill set.
 
+## [2026-05-01 21:26:02] - docs: update skills list with FastAPI
+- Added FastAPI and related libraries to the core technical skill set.
+
