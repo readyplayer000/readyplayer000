@@ -389,3 +389,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-05-01 21:26:02] - docs: update skills list with FastAPI
 - Added FastAPI and related libraries to the core technical skill set.
 
+## [2026-05-06 17:37:21] - refactor: clean up Deep Learning models documentation syntax
+- Cleaned up styling, corrected markdown links, and formatted code blocks in Deep Learning models logs.
+
