@@ -395,3 +395,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-05-08 19:09:04] - docs: update README with stateful full-stack apps project details
 - Updated profile repository to show new project achievements in stateful full-stack apps.
 
+## [2026-05-14 20:56:48] - docs: add comprehensive study notes for Computer Vision pipelines
+- Wrote detailed notes summarizing key algorithms and performance metrics for Computer Vision pipelines.
+
