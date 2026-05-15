@@ -401,3 +401,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-05-15 10:27:06] - refactor: update layout for transformer architectures asset files
 - Reorganized directory structure and updated absolute asset paths for transformer architectures.
 
+## [2026-05-15 13:14:47] - docs: update README with system design project details
+- Updated profile repository to show new project achievements in system design.
+
