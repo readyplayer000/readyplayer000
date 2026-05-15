@@ -398,3 +398,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-05-14 20:56:48] - docs: add comprehensive study notes for Computer Vision pipelines
 - Wrote detailed notes summarizing key algorithms and performance metrics for Computer Vision pipelines.
 
+## [2026-05-15 10:27:06] - refactor: update layout for transformer architectures asset files
+- Reorganized directory structure and updated absolute asset paths for transformer architectures.
+
