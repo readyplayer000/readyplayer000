@@ -404,3 +404,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-05-15 13:14:47] - docs: update README with system design project details
 - Updated profile repository to show new project achievements in system design.
 
+## [2026-05-16 13:22:23] - docs: add comprehensive study notes for SQL database schemas
+- Wrote detailed notes summarizing key algorithms and performance metrics for SQL database schemas.
+
