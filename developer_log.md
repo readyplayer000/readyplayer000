@@ -416,3 +416,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-05-18 13:42:00] - docs: add notes on Deep Learning models best practices
 - Compiled a summary of industry best practices and design patterns for Deep Learning models.
 
+## [2026-05-18 19:16:29] - style: adjust layout alignment of profile badges
+- Re-aligned badges, icons, and links in the primary profile header.
+
