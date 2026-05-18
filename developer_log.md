@@ -410,3 +410,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-05-16 15:09:15] - feat: initialize learning log for LangChain orchestration
 - Initialized developer log for studying LangChain orchestration.
 
+## [2026-05-18 11:14:29] - refactor: clean up system design documentation syntax
+- Cleaned up styling, corrected markdown links, and formatted code blocks in system design logs.
+
