@@ -422,3 +422,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-05-19 13:12:24] - refactor: optimize AWS cloud infrastructure log structure
 - Restructured log directory and markdown layout for AWS cloud infrastructure resources.
 
+## [2026-05-20 20:18:01] - style: adjust layout alignment of profile badges
+- Re-aligned badges, icons, and links in the primary profile header.
+
