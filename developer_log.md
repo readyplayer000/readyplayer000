@@ -428,3 +428,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-05-21 18:47:31] - refactor: clean up convolutional neural networks documentation syntax
 - Cleaned up styling, corrected markdown links, and formatted code blocks in convolutional neural networks logs.
 
+## [2026-05-21 20:03:58] - docs: update README with AWS cloud infrastructure project details
+- Updated profile repository to show new project achievements in AWS cloud infrastructure.
+
