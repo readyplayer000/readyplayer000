@@ -431,3 +431,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-05-21 20:03:58] - docs: update README with AWS cloud infrastructure project details
 - Updated profile repository to show new project achievements in AWS cloud infrastructure.
 
+## [2026-05-22 19:53:08] - docs: update progress on time-series forecasting
+- Documented latest progress, key challenges, and code patterns learned in time-series forecasting.
+
