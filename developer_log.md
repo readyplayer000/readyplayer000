@@ -443,3 +443,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-05-26 16:51:18] - refactor: clean up Deep Learning models documentation syntax
 - Cleaned up styling, corrected markdown links, and formatted code blocks in Deep Learning models logs.
 
+## [2026-05-26 20:55:21] - refactor: optimize transformer architectures log structure
+- Restructured log directory and markdown layout for transformer architectures resources.
+
