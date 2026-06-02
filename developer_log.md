@@ -455,3 +455,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-06-02 16:58:44] - docs: update skills list with Docker
 - Added Docker and related libraries to the core technical skill set.
 
+## [2026-06-02 19:04:40] - feat: initialize learning log for time-series forecasting
+- Initialized developer log for studying time-series forecasting.
+
