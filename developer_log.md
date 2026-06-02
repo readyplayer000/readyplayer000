@@ -452,3 +452,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-05-29 10:29:23] - refactor: clean up Deep Learning models documentation syntax
 - Cleaned up styling, corrected markdown links, and formatted code blocks in Deep Learning models logs.
 
+## [2026-06-02 16:58:44] - docs: update skills list with Docker
+- Added Docker and related libraries to the core technical skill set.
+
