@@ -458,3 +458,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-06-02 19:04:40] - feat: initialize learning log for time-series forecasting
 - Initialized developer log for studying time-series forecasting.
 
+## [2026-06-03 17:08:24] - docs: add comprehensive study notes for React state management
+- Wrote detailed notes summarizing key algorithms and performance metrics for React state management.
+
