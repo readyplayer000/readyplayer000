@@ -461,3 +461,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-06-03 17:08:24] - docs: add comprehensive study notes for React state management
 - Wrote detailed notes summarizing key algorithms and performance metrics for React state management.
 
+## [2026-06-05 10:53:31] - docs: update README with Computer Vision pipelines project details
+- Updated profile repository to show new project achievements in Computer Vision pipelines.
+
