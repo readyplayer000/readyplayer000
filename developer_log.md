@@ -464,3 +464,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-06-05 10:53:31] - docs: update README with Computer Vision pipelines project details
 - Updated profile repository to show new project achievements in Computer Vision pipelines.
 
+## [2026-06-08 19:23:34] - style: adjust layout alignment of profile badges
+- Re-aligned badges, icons, and links in the primary profile header.
+
