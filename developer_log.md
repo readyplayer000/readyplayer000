@@ -473,3 +473,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-06-09 16:05:42] - feat: add reference implementation for transformer architectures
 - Created a reference implementation and helper functions for transformer architectures.
 
+## [2026-06-09 18:01:03] - docs: add notes on convolutional neural networks best practices
+- Compiled a summary of industry best practices and design patterns for convolutional neural networks.
+
