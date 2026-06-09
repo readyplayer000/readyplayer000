@@ -467,3 +467,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-06-08 19:23:34] - style: adjust layout alignment of profile badges
 - Re-aligned badges, icons, and links in the primary profile header.
 
+## [2026-06-09 12:41:40] - style: improve markdown spacing for Deep Learning models
+- Tuned formatting, padding, and text alignment in the Deep Learning models log section.
+
