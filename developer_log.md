@@ -482,3 +482,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-06-10 19:55:01] - feat: integrate AWS CLI utility configurations
 - Configured local environment and setup files for AWS CLI integration.
 
+## [2026-06-11 13:03:08] - docs: add comprehensive study notes for Deep Learning models
+- Wrote detailed notes summarizing key algorithms and performance metrics for Deep Learning models.
+
