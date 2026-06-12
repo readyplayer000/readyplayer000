@@ -488,3 +488,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-06-12 16:32:14] - style: improve markdown spacing for OpenCV frame ingestion
 - Tuned formatting, padding, and text alignment in the OpenCV frame ingestion log section.
 
+## [2026-06-12 17:37:06] - docs: update progress on Computer Vision pipelines
+- Documented latest progress, key challenges, and code patterns learned in Computer Vision pipelines.
+
