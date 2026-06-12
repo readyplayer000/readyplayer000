@@ -485,3 +485,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-06-11 13:03:08] - docs: add comprehensive study notes for Deep Learning models
 - Wrote detailed notes summarizing key algorithms and performance metrics for Deep Learning models.
 
+## [2026-06-12 16:32:14] - style: improve markdown spacing for OpenCV frame ingestion
+- Tuned formatting, padding, and text alignment in the OpenCV frame ingestion log section.
+
