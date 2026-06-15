@@ -491,3 +491,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-06-12 17:37:06] - docs: update progress on Computer Vision pipelines
 - Documented latest progress, key challenges, and code patterns learned in Computer Vision pipelines.
 
+## [2026-06-15 10:20:38] - feat: add reference implementation for time-series forecasting
+- Created a reference implementation and helper functions for time-series forecasting.
+
