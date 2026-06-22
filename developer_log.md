@@ -512,3 +512,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-06-20 20:23:51] - feat: initialize learning log for LangChain orchestration
 - Initialized developer log for studying LangChain orchestration.
 
+## [2026-06-22 19:48:27] - refactor: update layout for Computer Vision pipelines asset files
+- Reorganized directory structure and updated absolute asset paths for Computer Vision pipelines.
+
