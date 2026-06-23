@@ -515,3 +515,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-06-22 19:48:27] - refactor: update layout for Computer Vision pipelines asset files
 - Reorganized directory structure and updated absolute asset paths for Computer Vision pipelines.
 
+## [2026-06-23 18:32:13] - feat: add schema definitions for AWS cloud infrastructure
+- Drafted system schemas and data validation rules for AWS cloud infrastructure.
+
