@@ -518,3 +518,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-06-23 18:32:13] - feat: add schema definitions for AWS cloud infrastructure
 - Drafted system schemas and data validation rules for AWS cloud infrastructure.
 
+## [2026-06-24 10:48:17] - docs: update skills list with TypeScript
+- Added TypeScript and related libraries to the core technical skill set.
+
