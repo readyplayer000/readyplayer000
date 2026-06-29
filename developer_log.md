@@ -524,3 +524,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-06-29 11:17:44] - docs: update progress on FastAPI microservices
 - Documented latest progress, key challenges, and code patterns learned in FastAPI microservices.
 
+## [2026-06-29 20:17:01] - docs: update skills list with Docker
+- Added Docker and related libraries to the core technical skill set.
+
