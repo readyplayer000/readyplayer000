@@ -533,3 +533,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-06-30 14:10:23] - docs: update README with convolutional neural networks project details
 - Updated profile repository to show new project achievements in convolutional neural networks.
 
+## [2026-07-01 10:17:28] - docs: update skills list with React
+- Added React and related libraries to the core technical skill set.
+
