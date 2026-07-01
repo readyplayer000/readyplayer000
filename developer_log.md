@@ -536,3 +536,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-01 10:17:28] - docs: update skills list with React
 - Added React and related libraries to the core technical skill set.
 
+## [2026-07-01 11:10:48] - docs: add notes on convolutional neural networks best practices
+- Compiled a summary of industry best practices and design patterns for convolutional neural networks.
+
