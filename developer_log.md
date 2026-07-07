@@ -560,3 +560,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-07 10:15:27] - docs: add comprehensive study notes for Deep Learning models
 - Wrote detailed notes summarizing key algorithms and performance metrics for Deep Learning models.
 
+## [2026-07-07 11:51:39] - refactor: update layout for stateful full-stack apps asset files
+- Reorganized directory structure and updated absolute asset paths for stateful full-stack apps.
+
