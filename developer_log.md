@@ -557,3 +557,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-06 15:36:25] - docs: update skills list with TensorFlow
 - Added TensorFlow and related libraries to the core technical skill set.
 
+## [2026-07-07 10:15:27] - docs: add comprehensive study notes for Deep Learning models
+- Wrote detailed notes summarizing key algorithms and performance metrics for Deep Learning models.
+
