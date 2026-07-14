@@ -578,3 +578,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-13 19:59:56] - docs: add comprehensive study notes for stateful full-stack apps
 - Wrote detailed notes summarizing key algorithms and performance metrics for stateful full-stack apps.
 
+## [2026-07-14 16:40:19] - refactor: update layout for Computer Vision pipelines asset files
+- Reorganized directory structure and updated absolute asset paths for Computer Vision pipelines.
+
