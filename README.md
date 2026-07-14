@@ -49,17 +49,17 @@ I am a 4th-year B.Tech student specializing in Artificial Intelligence and Machi
 
 ### 💼 Deployed Architectures & Featured Projects
 
-#### 🤖 1. Proxy — Full-Stack Microservices AI Assistant
+#### 🤖 1. TrioTax — AI-Powered Tax Compliance & Optimization Platform
 <p>
-  An advanced, production-ready AI Assistant engineered with a decoupled microservices architecture, state-of-the-art state orchestration, and semantic processing capabilities.
+  A full-stack, AI-driven financial assistant engineered with a decoupled microservices architecture to simplify tax calculations, regime comparisons, and Indian tax compliance.
 </p>
 
-- **🔧 Tech Stack:** React 18, TypeScript, Tailwind CSS, Node.js, PostgreSQL, FastAPI, LangChain, Google Gemini, Uvicorn
+- **🔧 Tech Stack:** React 18, TypeScript, Tailwind CSS, Node.js, PostgreSQL, FastAPI, LangChain, Google Gemini, Uvicorn, Docker
 - **📐 Architecture & Highlights:**
-  - Implemented a decoupled asynchronous communication model connecting a responsive, reactive React 18 client to a high-speed Python FastAPI backend via Uvicorn.
-  - Utilized LangChain for complex retrieval-augmented execution flows and multi-turn agent logic using Gemini LLMs.
-  - Implemented strong type-safety and request validation across all service interfaces using Zod on the frontend and Pydantic on the backend.
-  - Secured persistence layer using PostgreSQL database tables to store configuration, session states, and conversation logs.
+  - Engineered a decoupled, multi-tier system connecting a responsive React 18 client with a high-throughput Express.js REST API and a high-performance Python FastAPI AI agent microservice.
+  - Integrated an intelligent, multi-turn AI chatbot utilizing LangChain and Google Gemini for real-time tax projection, Section 80C headroom computation, and regime advisory.
+  - Formulated secure end-to-end data schemas using Zod and Pydantic, ensuring strict type-safety across frontend and backend boundaries.
+  - Developed a real-time visual analytics dashboard using Recharts and React Query to track income, expense, and investment ledgers.
 
 ---
 
