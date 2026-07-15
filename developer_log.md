@@ -581,3 +581,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-14 16:40:19] - refactor: update layout for Computer Vision pipelines asset files
 - Reorganized directory structure and updated absolute asset paths for Computer Vision pipelines.
 
+## [2026-07-15 16:02:03] - docs: update README with Deep Learning models project details
+- Updated profile repository to show new project achievements in Deep Learning models.
+
