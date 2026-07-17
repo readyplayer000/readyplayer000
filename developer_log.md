@@ -587,3 +587,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-16 16:37:35] - style: improve markdown spacing for Docker containerization
 - Tuned formatting, padding, and text alignment in the Docker containerization log section.
 
+## [2026-07-17 16:32:09] - style: adjust layout alignment of profile badges
+- Re-aligned badges, icons, and links in the primary profile header.
+
