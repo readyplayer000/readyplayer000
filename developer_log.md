@@ -590,3 +590,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-17 16:32:09] - style: adjust layout alignment of profile badges
 - Re-aligned badges, icons, and links in the primary profile header.
 
+## [2026-07-19 09:15:45] - docs: add notes on stateful full-stack apps best practices
+- Compiled a summary of industry best practices and design patterns for stateful full-stack apps.
+
