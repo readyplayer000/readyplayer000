@@ -596,3 +596,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-19 16:28:33] - style: adjust layout alignment of profile badges
 - Re-aligned badges, icons, and links in the primary profile header.
 
+## [2026-07-20 19:41:21] - feat: initialize learning log for edge AI deployment
+- Initialized developer log for studying edge AI deployment.
+
