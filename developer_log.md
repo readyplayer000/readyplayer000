@@ -602,3 +602,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-21 11:21:05] - docs: add notes on system design best practices
 - Compiled a summary of industry best practices and design patterns for system design.
 
+## [2026-07-21 19:58:38] - docs: update skills list with PostgreSQL
+- Added PostgreSQL and related libraries to the core technical skill set.
+
