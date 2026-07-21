@@ -599,3 +599,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-20 19:41:21] - feat: initialize learning log for edge AI deployment
 - Initialized developer log for studying edge AI deployment.
 
+## [2026-07-21 11:21:05] - docs: add notes on system design best practices
+- Compiled a summary of industry best practices and design patterns for system design.
+
