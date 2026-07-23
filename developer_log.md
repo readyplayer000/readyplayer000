@@ -605,3 +605,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-21 19:58:38] - docs: update skills list with PostgreSQL
 - Added PostgreSQL and related libraries to the core technical skill set.
 
+## [2026-07-23 19:50:21] - refactor: update layout for OpenCV frame ingestion asset files
+- Reorganized directory structure and updated absolute asset paths for OpenCV frame ingestion.
+
