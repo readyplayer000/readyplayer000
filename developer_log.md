@@ -608,3 +608,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-23 19:50:21] - refactor: update layout for OpenCV frame ingestion asset files
 - Reorganized directory structure and updated absolute asset paths for OpenCV frame ingestion.
 
+## [2026-07-24 14:19:11] - style: adjust layout alignment of profile badges
+- Re-aligned badges, icons, and links in the primary profile header.
+
