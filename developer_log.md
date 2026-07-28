@@ -617,3 +617,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-27 20:56:33] - feat: integrate PostgreSQL utility configurations
 - Configured local environment and setup files for PostgreSQL integration.
 
+## [2026-07-28 11:11:53] - docs: add comprehensive study notes for convolutional neural networks
+- Wrote detailed notes summarizing key algorithms and performance metrics for convolutional neural networks.
+
