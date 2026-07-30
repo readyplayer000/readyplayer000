@@ -620,3 +620,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-28 11:11:53] - docs: add comprehensive study notes for convolutional neural networks
 - Wrote detailed notes summarizing key algorithms and performance metrics for convolutional neural networks.
 
+## [2026-07-30 20:15:28] - docs: update skills list with TypeScript
+- Added TypeScript and related libraries to the core technical skill set.
+
