@@ -626,3 +626,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-31 12:23:43] - docs: add comprehensive study notes for React state management
 - Wrote detailed notes summarizing key algorithms and performance metrics for React state management.
 
+## [2026-07-31 18:28:29] - refactor: update layout for FastAPI microservices asset files
+- Reorganized directory structure and updated absolute asset paths for FastAPI microservices.
+
