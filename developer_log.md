@@ -623,3 +623,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-30 20:15:28] - docs: update skills list with TypeScript
 - Added TypeScript and related libraries to the core technical skill set.
 
+## [2026-07-31 12:23:43] - docs: add comprehensive study notes for React state management
+- Wrote detailed notes summarizing key algorithms and performance metrics for React state management.
+
