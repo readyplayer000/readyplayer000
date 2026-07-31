@@ -629,3 +629,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-31 18:28:29] - refactor: update layout for FastAPI microservices asset files
 - Reorganized directory structure and updated absolute asset paths for FastAPI microservices.
 
+## [2026-07-31 21:18:49] - feat: add schema definitions for transformer architectures
+- Drafted system schemas and data validation rules for transformer architectures.
+
