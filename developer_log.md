@@ -632,3 +632,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-31 21:18:49] - feat: add schema definitions for transformer architectures
 - Drafted system schemas and data validation rules for transformer architectures.
 
+## [2026-07-31 21:30:57] - docs: update progress on OpenCV frame ingestion
+- Documented latest progress, key challenges, and code patterns learned in OpenCV frame ingestion.
+
