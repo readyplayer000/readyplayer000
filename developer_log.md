@@ -635,3 +635,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 ## [2026-07-31 21:30:57] - docs: update progress on OpenCV frame ingestion
 - Documented latest progress, key challenges, and code patterns learned in OpenCV frame ingestion.
 
+
+## [2026-08-03 15:04:34] - feat: update PyTorch spatial attention
+- Updated Visium Bahdanau LSTM attention weights.
