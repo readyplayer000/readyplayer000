@@ -641,3 +641,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-08-04 13:49:04] - perf: tune CUDA mmap data loader
 - Adjusted parameters for memory-mapped NumPy array batching.
+
+## [2026-08-06 21:24:29] - refactor: clean up FastAPI microservice
+- Simplified endpoint validation and Pydantic schemas.
