@@ -644,3 +644,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-08-06 21:24:29] - refactor: clean up FastAPI microservice
 - Simplified endpoint validation and Pydantic schemas.
+
+## [2026-08-08 21:43:43] - feat: update PyTorch spatial attention
+- Updated Visium Bahdanau LSTM attention weights.
