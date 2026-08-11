@@ -650,3 +650,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-08-11 11:17:27] - refactor: clean up XLM-RoBERTa clinical NLP
 - Simplified multilingual EHR symptom extraction.
+
+## [2026-08-11 22:38:11] - docs: update notes on FastAPI microservice
+- Added notes for endpoint validation and Pydantic schemas.
