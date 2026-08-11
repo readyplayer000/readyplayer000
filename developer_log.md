@@ -647,3 +647,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-08-08 21:43:43] - feat: update PyTorch spatial attention
 - Updated Visium Bahdanau LSTM attention weights.
+
+## [2026-08-11 11:17:27] - refactor: clean up XLM-RoBERTa clinical NLP
+- Simplified multilingual EHR symptom extraction.
