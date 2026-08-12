@@ -653,3 +653,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-08-11 22:38:11] - docs: update notes on FastAPI microservice
 - Added notes for endpoint validation and Pydantic schemas.
+
+## [2026-08-12 10:25:39] - refactor: clean up Tax-Intelligence engine
+- Simplified Section 80C logic and regime comparison.
