@@ -659,3 +659,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-08-13 10:15:04] - feat: update Tax-Intelligence engine
 - Updated Section 80C logic and regime comparison.
+
+## [2026-08-13 11:53:07] - docs: update notes on portfolio site
+- Added notes for layout polish and project metadata.
