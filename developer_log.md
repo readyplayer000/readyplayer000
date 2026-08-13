@@ -662,3 +662,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-08-13 11:53:07] - docs: update notes on portfolio site
 - Added notes for layout polish and project metadata.
+
+## [2026-08-13 11:58:12] - fix: fix edge case in Zod schema validation
+- Resolved boundary issue in shared request and response runtime checks.
