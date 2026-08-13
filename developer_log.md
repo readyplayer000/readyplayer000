@@ -656,3 +656,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-08-12 10:25:39] - refactor: clean up Tax-Intelligence engine
 - Simplified Section 80C logic and regime comparison.
+
+## [2026-08-13 10:15:04] - feat: update Tax-Intelligence engine
+- Updated Section 80C logic and regime comparison.
