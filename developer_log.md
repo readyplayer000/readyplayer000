@@ -671,3 +671,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-08-14 21:16:45] - fix: fix edge case in Docker build
 - Resolved boundary issue in layer caching and slim runtime image.
+
+## [2026-08-14 22:01:36] - docs: update notes on PyTorch spatial attention
+- Added notes for Visium Bahdanau LSTM attention weights.
