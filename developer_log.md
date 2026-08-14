@@ -665,3 +665,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-08-13 11:58:12] - fix: fix edge case in Zod schema validation
 - Resolved boundary issue in shared request and response runtime checks.
+
+## [2026-08-14 19:30:03] - docs: update notes on EfficientNet-B3 backbone
+- Added notes for feature extraction and inference pass.
