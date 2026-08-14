@@ -668,3 +668,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-08-14 19:30:03] - docs: update notes on EfficientNet-B3 backbone
 - Added notes for feature extraction and inference pass.
+
+## [2026-08-14 21:16:45] - fix: fix edge case in Docker build
+- Resolved boundary issue in layer caching and slim runtime image.
