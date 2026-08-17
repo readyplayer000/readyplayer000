@@ -680,3 +680,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-08-17 11:49:32] - docs: update notes on portfolio site
 - Added notes for layout polish and project metadata.
+
+## [2026-08-17 16:36:32] - feat: update Docker build
+- Updated layer caching and slim runtime image.
