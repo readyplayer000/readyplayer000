@@ -683,3 +683,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-08-17 16:36:32] - feat: update Docker build
 - Updated layer caching and slim runtime image.
+
+## [2026-08-20 12:22:53] - refactor: clean up portfolio site
+- Simplified layout polish and project metadata.
