@@ -686,3 +686,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-08-20 12:22:53] - refactor: clean up portfolio site
 - Simplified layout polish and project metadata.
+
+## [2026-08-26 13:16:54] - feat: update Tax-Intelligence engine
+- Updated Section 80C logic and regime comparison.
