@@ -695,3 +695,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-08-31 10:33:14] - fix: fix edge case in OpenCV frame ingestion
 - Resolved boundary issue in stream decoding and object tracking.
+
+## [2026-08-31 18:34:09] - fix: fix edge case in PostgreSQL indexing
+- Resolved boundary issue in query plan tuning and pool settings.
