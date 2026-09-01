@@ -698,3 +698,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-08-31 18:34:09] - fix: fix edge case in PostgreSQL indexing
 - Resolved boundary issue in query plan tuning and pool settings.
+
+## [2026-09-01 21:54:53] - docs: update notes on portfolio site
+- Added notes for layout polish and project metadata.
