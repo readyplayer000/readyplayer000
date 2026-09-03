@@ -701,3 +701,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-09-01 21:54:53] - docs: update notes on portfolio site
 - Added notes for layout polish and project metadata.
+
+## [2026-09-03 13:51:08] - fix: fix edge case in LangChain RAG pipeline
+- Resolved boundary issue in document chunking and retrieval tuning.
