@@ -707,3 +707,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-09-07 18:29:58] - docs: update notes on OpenCV frame ingestion
 - Added notes for stream decoding and object tracking.
+
+## [2026-09-07 19:06:33] - refactor: clean up FastAPI microservice
+- Simplified endpoint validation and Pydantic schemas.
