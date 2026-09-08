@@ -710,3 +710,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-09-07 19:06:33] - refactor: clean up FastAPI microservice
 - Simplified endpoint validation and Pydantic schemas.
+
+## [2026-09-08 14:49:54] - refactor: clean up OpenCV frame ingestion
+- Simplified stream decoding and object tracking.
