@@ -713,3 +713,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-09-08 14:49:54] - refactor: clean up OpenCV frame ingestion
 - Simplified stream decoding and object tracking.
+
+## [2026-09-08 16:02:55] - fix: fix edge case in Tax-Intelligence engine
+- Resolved boundary issue in Section 80C logic and regime comparison.
