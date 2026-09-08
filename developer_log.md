@@ -716,3 +716,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-09-08 16:02:55] - fix: fix edge case in Tax-Intelligence engine
 - Resolved boundary issue in Section 80C logic and regime comparison.
+
+## [2026-09-08 17:41:21] - refactor: clean up Tax-Intelligence engine
+- Simplified Section 80C logic and regime comparison.
