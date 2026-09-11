@@ -719,3 +719,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-09-08 17:41:21] - refactor: clean up Tax-Intelligence engine
 - Simplified Section 80C logic and regime comparison.
+
+## [2026-09-11 22:27:18] - feat: update CS50AI exercises
+- Updated search, inference, and constraint logic.
