@@ -722,3 +722,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-09-11 22:27:18] - feat: update CS50AI exercises
 - Updated search, inference, and constraint logic.
+
+## [2026-09-17 18:50:55] - docs: update notes on Docker build
+- Added notes for layer caching and slim runtime image.
