@@ -725,3 +725,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-09-17 18:50:55] - docs: update notes on Docker build
 - Added notes for layer caching and slim runtime image.
+
+## [2026-09-18 16:26:14] - feat: update CUDA mmap data loader
+- Updated memory-mapped NumPy array batching.
