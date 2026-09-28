@@ -734,3 +734,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-09-24 17:09:52] - perf: tune OpenCV frame ingestion
 - Adjusted parameters for stream decoding and object tracking.
+
+## [2026-09-28 11:51:39] - docs: update notes on Zod schema validation
+- Added notes for shared request and response runtime checks.
