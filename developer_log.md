@@ -737,3 +737,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-09-28 11:51:39] - docs: update notes on Zod schema validation
 - Added notes for shared request and response runtime checks.
+
+## [2026-09-29 17:47:32] - fix: fix edge case in XLM-RoBERTa clinical NLP
+- Resolved boundary issue in multilingual EHR symptom extraction.
