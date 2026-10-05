@@ -740,3 +740,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-09-29 17:47:32] - fix: fix edge case in XLM-RoBERTa clinical NLP
 - Resolved boundary issue in multilingual EHR symptom extraction.
+
+## [2026-10-05 10:02:59] - docs: update notes on Docker build
+- Added notes for layer caching and slim runtime image.
