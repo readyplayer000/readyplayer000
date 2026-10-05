@@ -743,3 +743,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-10-05 10:02:59] - docs: update notes on Docker build
 - Added notes for layer caching and slim runtime image.
+
+## [2026-10-05 15:48:46] - feat: update FastAPI microservice
+- Updated endpoint validation and Pydantic schemas.
