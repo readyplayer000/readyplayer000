@@ -755,3 +755,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-10-08 15:18:23] - feat: update EfficientNet-B3 backbone
 - Updated feature extraction and inference pass.
+
+## [2026-10-08 22:43:38] - feat: update FastAPI microservice
+- Updated endpoint validation and Pydantic schemas.
