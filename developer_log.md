@@ -758,3 +758,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-10-08 22:43:38] - feat: update FastAPI microservice
 - Updated endpoint validation and Pydantic schemas.
+
+## [2026-10-09 16:16:37] - perf: tune portfolio site
+- Adjusted parameters for layout polish and project metadata.
