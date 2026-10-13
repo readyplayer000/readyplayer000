@@ -761,3 +761,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-10-09 16:16:37] - perf: tune portfolio site
 - Adjusted parameters for layout polish and project metadata.
+
+## [2026-10-13 12:02:33] - feat: update PyTorch spatial attention
+- Updated Visium Bahdanau LSTM attention weights.
