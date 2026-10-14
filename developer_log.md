@@ -764,3 +764,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-10-13 12:02:33] - feat: update PyTorch spatial attention
 - Updated Visium Bahdanau LSTM attention weights.
+
+## [2026-10-14 16:56:50] - fix: fix edge case in Tax-Intelligence engine
+- Resolved boundary issue in Section 80C logic and regime comparison.
