@@ -767,3 +767,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-10-14 16:56:50] - fix: fix edge case in Tax-Intelligence engine
 - Resolved boundary issue in Section 80C logic and regime comparison.
+
+## [2026-10-14 22:10:50] - feat: update Zod schema validation
+- Updated shared request and response runtime checks.
