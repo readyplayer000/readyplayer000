@@ -770,3 +770,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-10-14 22:10:50] - feat: update Zod schema validation
 - Updated shared request and response runtime checks.
+
+## [2026-10-15 11:36:29] - docs: update notes on PyTorch spatial attention
+- Added notes for Visium Bahdanau LSTM attention weights.
