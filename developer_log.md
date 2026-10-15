@@ -776,3 +776,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-10-15 19:09:19] - docs: update notes on Docker build
 - Added notes for layer caching and slim runtime image.
+
+## [2026-10-15 19:12:05] - feat: update Tax-Intelligence engine
+- Updated Section 80C logic and regime comparison.
