@@ -773,3 +773,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-10-15 11:36:29] - docs: update notes on PyTorch spatial attention
 - Added notes for Visium Bahdanau LSTM attention weights.
+
+## [2026-10-15 19:09:19] - docs: update notes on Docker build
+- Added notes for layer caching and slim runtime image.
