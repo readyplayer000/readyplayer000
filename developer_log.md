@@ -779,3 +779,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-10-15 19:12:05] - feat: update Tax-Intelligence engine
 - Updated Section 80C logic and regime comparison.
+
+## [2026-10-16 10:47:16] - fix: fix edge case in OpenCV frame ingestion
+- Resolved boundary issue in stream decoding and object tracking.
