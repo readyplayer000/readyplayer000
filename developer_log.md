@@ -788,3 +788,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-10-19 15:58:44] - fix: fix edge case in portfolio site
 - Resolved boundary issue in layout polish and project metadata.
+
+## [2026-10-24 17:57:43] - fix: fix edge case in Tax-Intelligence engine
+- Resolved boundary issue in Section 80C logic and regime comparison.
