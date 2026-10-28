@@ -794,3 +794,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-10-26 11:40:18] - refactor: clean up PyTorch spatial attention
 - Simplified Visium Bahdanau LSTM attention weights.
+
+## [2026-10-28 21:04:45] - feat: update OpenCV frame ingestion
+- Updated stream decoding and object tracking.
