@@ -797,3 +797,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-10-28 21:04:45] - feat: update OpenCV frame ingestion
 - Updated stream decoding and object tracking.
+
+## [2026-10-29 20:13:23] - fix: fix edge case in FastAPI microservice
+- Resolved boundary issue in endpoint validation and Pydantic schemas.
