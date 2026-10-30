@@ -803,3 +803,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-10-30 16:38:25] - refactor: clean up React 18 & TypeScript UI
 - Simplified React Query state and Recharts components.
+
+## [2026-10-30 20:08:44] - refactor: clean up PostgreSQL indexing
+- Simplified query plan tuning and pool settings.
