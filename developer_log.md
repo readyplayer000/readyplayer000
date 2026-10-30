@@ -800,3 +800,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-10-29 20:13:23] - fix: fix edge case in FastAPI microservice
 - Resolved boundary issue in endpoint validation and Pydantic schemas.
+
+## [2026-10-30 16:38:25] - refactor: clean up React 18 & TypeScript UI
+- Simplified React Query state and Recharts components.
