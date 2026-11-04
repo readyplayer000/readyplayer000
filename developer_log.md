@@ -815,3 +815,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-11-04 12:01:58] - docs: update notes on React 18 & TypeScript UI
 - Added notes for React Query state and Recharts components.
+
+## [2026-11-04 12:30:13] - docs: update notes on Tax-Intelligence engine
+- Added notes for Section 80C logic and regime comparison.
