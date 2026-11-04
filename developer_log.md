@@ -818,3 +818,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-11-04 12:30:13] - docs: update notes on Tax-Intelligence engine
 - Added notes for Section 80C logic and regime comparison.
+
+## [2026-11-04 13:51:22] - feat: update LangChain RAG pipeline
+- Updated document chunking and retrieval tuning.
