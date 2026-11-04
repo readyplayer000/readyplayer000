@@ -812,3 +812,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-11-02 15:08:15] - feat: update CS50AI exercises
 - Updated search, inference, and constraint logic.
+
+## [2026-11-04 12:01:58] - docs: update notes on React 18 & TypeScript UI
+- Added notes for React Query state and Recharts components.
