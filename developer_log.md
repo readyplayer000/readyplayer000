@@ -824,3 +824,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-11-05 15:57:52] - perf: tune CUDA mmap data loader
 - Adjusted parameters for memory-mapped NumPy array batching.
+
+## [2026-11-06 22:12:18] - refactor: clean up Docker build
+- Simplified layer caching and slim runtime image.
