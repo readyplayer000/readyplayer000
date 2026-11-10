@@ -827,3 +827,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-11-06 22:12:18] - refactor: clean up Docker build
 - Simplified layer caching and slim runtime image.
+
+## [2026-11-10 22:00:14] - feat: update Zod schema validation
+- Updated shared request and response runtime checks.
