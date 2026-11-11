@@ -830,3 +830,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-11-10 22:00:14] - feat: update Zod schema validation
 - Updated shared request and response runtime checks.
+
+## [2026-11-11 21:06:35] - docs: update notes on Tabular Transformer
+- Added notes for feature fusion across lab metrics.
