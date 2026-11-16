@@ -833,3 +833,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-11-11 21:06:35] - docs: update notes on Tabular Transformer
 - Added notes for feature fusion across lab metrics.
+
+## [2026-11-16 13:34:22] - refactor: clean up OpenCV frame ingestion
+- Simplified stream decoding and object tracking.
