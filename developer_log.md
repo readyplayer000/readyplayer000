@@ -836,3 +836,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-11-16 13:34:22] - refactor: clean up OpenCV frame ingestion
 - Simplified stream decoding and object tracking.
+
+## [2026-11-17 10:40:54] - refactor: clean up portfolio site
+- Simplified layout polish and project metadata.
