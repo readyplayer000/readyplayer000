@@ -845,3 +845,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-11-18 16:59:10] - docs: update notes on PyTorch spatial attention
 - Added notes for Visium Bahdanau LSTM attention weights.
+
+## [2026-11-18 18:58:36] - refactor: clean up PostgreSQL indexing
+- Simplified query plan tuning and pool settings.
