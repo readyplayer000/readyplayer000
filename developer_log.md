@@ -842,3 +842,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-11-17 15:45:01] - docs: update notes on Tax-Intelligence engine
 - Added notes for Section 80C logic and regime comparison.
+
+## [2026-11-18 16:59:10] - docs: update notes on PyTorch spatial attention
+- Added notes for Visium Bahdanau LSTM attention weights.
