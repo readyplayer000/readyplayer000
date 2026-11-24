@@ -848,3 +848,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-11-18 18:58:36] - refactor: clean up PostgreSQL indexing
 - Simplified query plan tuning and pool settings.
+
+## [2026-11-24 11:05:37] - fix: fix edge case in CUDA mmap data loader
+- Resolved boundary issue in memory-mapped NumPy array batching.
