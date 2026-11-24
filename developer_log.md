@@ -851,3 +851,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-11-24 11:05:37] - fix: fix edge case in CUDA mmap data loader
 - Resolved boundary issue in memory-mapped NumPy array batching.
+
+## [2026-11-24 14:51:14] - perf: tune portfolio site
+- Adjusted parameters for layout polish and project metadata.
