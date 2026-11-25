@@ -854,3 +854,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-11-24 14:51:14] - perf: tune portfolio site
 - Adjusted parameters for layout polish and project metadata.
+
+## [2026-11-25 10:57:07] - refactor: clean up Tax-Intelligence engine
+- Simplified Section 80C logic and regime comparison.
