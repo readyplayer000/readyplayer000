@@ -860,3 +860,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-11-27 15:39:24] - refactor: clean up Tax-Intelligence engine
 - Simplified Section 80C logic and regime comparison.
+
+## [2026-12-01 10:59:32] - fix: fix edge case in Docker build
+- Resolved boundary issue in layer caching and slim runtime image.
