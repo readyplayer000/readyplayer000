@@ -863,3 +863,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-12-01 10:59:32] - fix: fix edge case in Docker build
 - Resolved boundary issue in layer caching and slim runtime image.
+
+## [2026-12-01 16:07:20] - docs: update notes on CUDA mmap data loader
+- Added notes for memory-mapped NumPy array batching.
