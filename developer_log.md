@@ -866,3 +866,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-12-01 16:07:20] - docs: update notes on CUDA mmap data loader
 - Added notes for memory-mapped NumPy array batching.
+
+## [2026-12-03 22:37:48] - refactor: clean up FastAPI microservice
+- Simplified endpoint validation and Pydantic schemas.
