@@ -869,3 +869,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-12-03 22:37:48] - refactor: clean up FastAPI microservice
 - Simplified endpoint validation and Pydantic schemas.
+
+## [2026-12-04 13:08:07] - perf: tune FastAPI microservice
+- Adjusted parameters for endpoint validation and Pydantic schemas.
