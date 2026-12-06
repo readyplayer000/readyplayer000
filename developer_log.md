@@ -872,3 +872,6 @@ A log of features designed, tools learned, and research conducted during 2026.
 
 ## [2026-12-04 13:08:07] - perf: tune FastAPI microservice
 - Adjusted parameters for endpoint validation and Pydantic schemas.
+
+## [2026-12-06 19:06:26] - docs: update notes on FastAPI microservice
+- Added notes for endpoint validation and Pydantic schemas.
