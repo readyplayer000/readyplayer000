@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 278" width="100%" role="img" aria-label="Technical Arsenal and Core Stack">
+  <rect x="0.5" y="0.5" width="859" height="277" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Header -->
+  <circle cx="32" cy="24" r="4" fill="#d4ff00">
+    <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="46" y="28" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#d4ff00">TECHNICAL ARSENAL</text>
+  <text x="830" y="28" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" fill="#7d8590">AI/ML · FULL-STACK · DEVOPS</text>
+  <line x1="1" y1="46" x2="859" y2="46" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Category 1: AI & Machine Learning -->
+  <text x="28" y="69" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#8b949e">AI &amp; MACHINE LEARNING</text>
+  <g transform="translate(28, 78)" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" font-weight="600" fill="#e6edf3">
+    <g transform="translate(0, 0)">
+      <rect width="88" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#3776ab"/>
+      <text x="25" y="18">Python</text>
+    </g>
+    <g transform="translate(96, 0)">
+      <rect width="94" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#ee4c2c"/>
+      <text x="25" y="18">PyTorch</text>
+    </g>
+    <g transform="translate(198, 0)">
+      <rect width="114" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#ff6f00"/>
+      <text x="25" y="18">TensorFlow</text>
+    </g>
+    <g transform="translate(320, 0)">
+      <rect width="126" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#f7931e"/>
+      <text x="25" y="18">Scikit-Learn</text>
+    </g>
+    <g transform="translate(454, 0)">
+      <rect width="88" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#5c3ee8"/>
+      <text x="25" y="18">OpenCV</text>
+    </g>
+    <g transform="translate(550, 0)">
+      <rect width="108" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#3fb950"/>
+      <text x="25" y="18">LangChain</text>
+    </g>
+    <g transform="translate(666, 0)">
+      <rect width="136" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#8e75c2"/>
+      <text x="25" y="18">Google Gemini</text>
+    </g>
+  </g>
+
+  <!-- Category 2: Frontend Architecture -->
+  <text x="28" y="132" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#8b949e">FRONTEND ARCHITECTURE</text>
+  <g transform="translate(28, 141)" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" font-weight="600" fill="#e6edf3">
+    <g transform="translate(0, 0)">
+      <rect width="112" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#3178c6"/>
+      <text x="25" y="18">TypeScript</text>
+    </g>
+    <g transform="translate(120, 0)">
+      <rect width="98" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#61dafb"/>
+      <text x="25" y="18">React 18</text>
+    </g>
+    <g transform="translate(226, 0)">
+      <rect width="74" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#646cff"/>
+      <text x="25" y="18">Vite</text>
+    </g>
+    <g transform="translate(308, 0)">
+      <rect width="126" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#38bdf8"/>
+      <text x="25" y="18">Tailwind CSS</text>
+    </g>
+    <g transform="translate(442, 0)">
+      <rect width="128" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#0055ff"/>
+      <text x="25" y="18">Framer Motion</text>
+    </g>
+    <g transform="translate(578, 0)">
+      <rect width="120" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#ff4154"/>
+      <text x="25" y="18">React Query</text>
+    </g>
+    <g transform="translate(706, 0)">
+      <rect width="96" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#e69f00"/>
+      <text x="25" y="18">Zustand</text>
+    </g>
+  </g>
+
+  <!-- Category 3: Backend, Data & DevOps -->
+  <text x="28" y="195" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#8b949e">BACKEND, DATA &amp; INFRASTRUCTURE</text>
+  <g transform="translate(28, 204)" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" font-weight="600" fill="#e6edf3">
+    <g transform="translate(0, 0)">
+      <rect width="92" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#009688"/>
+      <text x="25" y="18">FastAPI</text>
+    </g>
+    <g transform="translate(100, 0)">
+      <rect width="94" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#339933"/>
+      <text x="25" y="18">Node.js</text>
+    </g>
+    <g transform="translate(202, 0)">
+      <rect width="94" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#8b949e"/>
+      <text x="25" y="18">Express</text>
+    </g>
+    <g transform="translate(304, 0)">
+      <rect width="114" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#4169e1"/>
+      <text x="25" y="18">PostgreSQL</text>
+    </g>
+    <g transform="translate(426, 0)">
+      <rect width="102" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#e92063"/>
+      <text x="25" y="18">Pydantic</text>
+    </g>
+    <g transform="translate(536, 0)">
+      <rect width="68" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#3e67b1"/>
+      <text x="25" y="18">Zod</text>
+    </g>
+    <g transform="translate(612, 0)">
+      <rect width="88" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#2496ed"/>
+      <text x="25" y="18">Docker</text>
+    </g>
+    <g transform="translate(708, 0)">
+      <rect width="94" height="28" rx="6" fill="#161b22" stroke="#2b313a"/>
+      <circle cx="14" cy="14" r="4" fill="#f05032"/>
+      <text x="25" y="18">Git / CI</text>
+    </g>
+  </g>
+</svg>

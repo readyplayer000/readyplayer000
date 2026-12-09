@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 274" width="100%" role="img" aria-label="Sector Allocation - Top Languages">
+  <!-- Card Surface -->
+  <rect x="0.5" y="0.5" width="859" height="273" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Header -->
+  <polygon points="34,23 39.5,32.5 28.5,32.5" fill="#22c55e"/>
+  <text x="48" y="32" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2.4" fill="#22c55e">SECTOR ALLOCATION</text>
+  <line x1="1" y1="54" x2="859" y2="54" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Row 1: TypeScript 58% -->
+  <g transform="translate(0, 80)">
+    <rect x="30" y="0" width="22" height="22" rx="4" fill="#3178c6"/>
+    <text x="41" y="16" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#ffffff">TS</text>
+    <text x="64" y="16" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#f0f6fc">TypeScript</text>
+    <rect x="220" y="3" width="530" height="16" rx="8" fill="#262c36"/>
+    <rect x="220" y="3" width="307.4" height="16" rx="8" fill="#2f81f7">
+      <animate attributeName="width" from="0" to="307.4" dur="0.8s" fill="freeze"/>
+    </rect>
+    <text x="826" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Segoe UI', monospace" font-size="13.5" font-weight="500" fill="#8b949e">58%</text>
+  </g>
+
+  <!-- Row 2: Python 32% -->
+  <g transform="translate(0, 118)">
+    <!-- Python Emblem -->
+    <g transform="translate(30, 0)">
+      <rect width="22" height="22" rx="5" fill="#161b22"/>
+      <path d="M10.9 2.5C7.1 2.5 7.4 4.1 7.4 4.1v1.7h3.6v.5H5.9S3.5 6 3.5 9.8c0 3.8 2.1 3.7 2.1 3.7h1.2v-1.8s-.1-2.1 2.1-2.1h3.5s2 0 2-1.9V4.5s.3-2-3.5-2zm-1.9 1.2a.65.65 0 1 1 0 1.3.65.65 0 0 1 0-1.3z" fill="#3776ab"/>
+      <path d="M11.1 19.5c3.8 0 3.5-1.6 3.5-1.6v-1.7H11v-.5h5.1s2.4.3 2.4-3.5c0-3.8-2.1-3.7-2.1-3.7h-1.2v1.8s.1 2.1-2.1 2.1H9.6s-2 0-2 1.9v3.2s-.3 2 3.5 2zm1.9-1.2a.65.65 0 1 1 0-1.3.65.65 0 0 1 0 1.3z" fill="#ffd43b"/>
+    </g>
+    <text x="64" y="16" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#f0f6fc">Python</text>
+    <rect x="220" y="3" width="530" height="16" rx="8" fill="#262c36"/>
+    <rect x="220" y="3" width="169.6" height="16" rx="8" fill="#3572a5">
+      <animate attributeName="width" from="0" to="169.6" dur="0.8s" fill="freeze"/>
+    </rect>
+    <text x="826" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Segoe UI', monospace" font-size="13.5" font-weight="500" fill="#8b949e">32%</text>
+  </g>
+
+  <!-- Row 3: CSS 5% -->
+  <g transform="translate(0, 156)">
+    <rect x="30" y="0" width="22" height="22" rx="4" fill="#9b72cf"/>
+    <text x="41" y="16" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff">3</text>
+    <text x="64" y="16" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#f0f6fc">CSS</text>
+    <rect x="220" y="3" width="530" height="16" rx="8" fill="#262c36"/>
+    <rect x="220" y="3" width="26.5" height="16" rx="8" fill="#a371f7">
+      <animate attributeName="width" from="0" to="26.5" dur="0.8s" fill="freeze"/>
+    </rect>
+    <text x="826" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Segoe UI', monospace" font-size="13.5" font-weight="500" fill="#8b949e">5%</text>
+  </g>
+
+  <!-- Row 4: JavaScript 3% -->
+  <g transform="translate(0, 194)">
+    <rect x="30" y="0" width="22" height="22" rx="4" fill="#f1e05a"/>
+    <text x="41" y="16" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="800" fill="#0d1117">JS</text>
+    <text x="64" y="16" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#f0f6fc">JavaScript</text>
+    <rect x="220" y="3" width="530" height="16" rx="8" fill="#262c36"/>
+    <rect x="220" y="3" width="18" height="16" rx="8" fill="#f1e05a">
+      <animate attributeName="width" from="0" to="18" dur="0.8s" fill="freeze"/>
+    </rect>
+    <text x="826" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Segoe UI', monospace" font-size="13.5" font-weight="500" fill="#8b949e">3%</text>
+  </g>
+
+  <!-- Row 5: HTML 2% -->
+  <g transform="translate(0, 232)">
+    <rect x="30" y="0" width="22" height="22" rx="4" fill="#e34c26"/>
+    <text x="41" y="16" text-anchor="middle" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff">5</text>
+    <text x="64" y="16" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#f0f6fc">HTML</text>
+    <rect x="220" y="3" width="530" height="16" rx="8" fill="#262c36"/>
+    <rect x="220" y="3" width="16" height="16" rx="8" fill="#e34c26">
+      <animate attributeName="width" from="0" to="16" dur="0.8s" fill="freeze"/>
+    </rect>
+    <text x="826" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Segoe UI', monospace" font-size="13.5" font-weight="500" fill="#8b949e">2%</text>
+  </g>
+</svg>

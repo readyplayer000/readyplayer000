@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="100%" role="img" aria-label="Rohith - AI and Machine Learning Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="55%" stop-color="#10151f"/>
+      <stop offset="100%" stop-color="#090b10"/>
+    </linearGradient>
+    <radialGradient id="spotGlow" cx="28%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#263147" stop-opacity="0.45"/>
+      <stop offset="65%" stop-color="#121824" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0a0c10" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="limeGlow" cx="76%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#d4ff00" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#d4ff00" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="860" height="400" rx="14"/>
+    </clipPath>
+    <clipPath id="marqueeClip">
+      <rect x="0" y="354" width="860" height="46"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Canvas -->
+    <rect width="860" height="400" fill="url(#bgGrad)"/>
+    <rect width="860" height="400" fill="url(#spotGlow)"/>
+    <rect width="860" height="400" fill="url(#limeGlow)"/>
+
+    <!-- Subtle Architectural Grid / Floating Tiles (Right Side) -->
+    <g opacity="0.9">
+      <rect x="492" y="18" width="96" height="96" rx="4" fill="#ffffff" fill-opacity="0.035">
+        <animate attributeName="fill-opacity" values="0.025;0.055;0.025" dur="7s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="610" y="74" width="116" height="116" rx="4" fill="#ffffff" fill-opacity="0.05">
+        <animate attributeName="fill-opacity" values="0.04;0.075;0.04" dur="9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="742" y="24" width="94" height="94" rx="4" fill="#ffffff" fill-opacity="0.03">
+        <animate attributeName="fill-opacity" values="0.02;0.05;0.02" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="530" y="156" width="86" height="86" rx="4" fill="#ffffff" fill-opacity="0.04">
+        <animate attributeName="fill-opacity" values="0.03;0.065;0.03" dur="6.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="650" y="206" width="108" height="108" rx="4" fill="#d4ff00" fill-opacity="0.025">
+        <animate attributeName="fill-opacity" values="0.015;0.045;0.015" dur="10s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="774" y="148" width="70" height="70" rx="4" fill="#ffffff" fill-opacity="0.035"/>
+      <rect x="454" y="254" width="74" height="74" rx="4" fill="#ffffff" fill-opacity="0.025"/>
+      <rect x="772" y="258" width="64" height="64" rx="4" fill="#ffffff" fill-opacity="0.03"/>
+    </g>
+
+    <!-- Subtle Vertical & Horizontal Guide Hairlines -->
+    <line x1="0" y1="54" x2="860" y2="54" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    <line x1="0" y1="354" x2="860" y2="354" stroke="#d4ff00" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Top Metadata Bar -->
+    <g font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.8" fill="#8b949e">
+      <text x="44" y="34">@READYPLAYER000</text>
+      <text x="430" y="34" text-anchor="middle">(PORTFOLIO)</text>
+      <text x="816" y="34" text-anchor="end">ON GITHUB SINCE 2025</text>
+    </g>
+
+    <!-- HI, I'M Tagline -->
+    <rect x="44" y="96" width="9" height="9" rx="1.5" fill="#d4ff00"/>
+    <text x="62" y="105" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="2.8" fill="#e6edf3">HI, I'M</text>
+
+    <!-- Primary Display Name -->
+    <text x="40" y="196" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="94" font-weight="900" letter-spacing="-3" fill="#ffffff">ROHITH<tspan fill="#d4ff00">.</tspan></text>
+
+    <!-- Outlined Role Title -->
+    <g font-family="'Inter', 'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="1.6" fill="#ffffff" fill-opacity="0.03" stroke="#9ea7b3" stroke-width="1.35">
+      <text x="44" y="244">AI &amp; MACHINE LEARNING</text>
+      <text x="44" y="284">ENGINEER</text>
+    </g>
+
+    <!-- Bottom Metadata Row -->
+    <g font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.2" fill="#7d8590">
+      <text x="44" y="336">(SCROLL) &#8595;</text>
+      <text x="816" y="336" text-anchor="end">github.com/readyplayer000</text>
+    </g>
+
+    <!-- Signature Neon Lime Scrolling Marquee -->
+    <g clip-path="url(#marqueeClip)">
+      <rect x="0" y="354" width="860" height="46" fill="#d4ff00"/>
+      <g font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="14" font-weight="800" letter-spacing="1.4" fill="#0a0c10">
+        <g>
+          <text x="0" y="382" textLength="1240" lengthAdjust="spacing">TYPESCRIPT + PYTHON + PYTORCH + REACT + FASTAPI + LANGCHAIN + OPENCV + TENSORFLOW + POSTGRESQL + DOCKER + &#160;</text>
+          <text x="1240" y="382" textLength="1240" lengthAdjust="spacing">TYPESCRIPT + PYTHON + PYTORCH + REACT + FASTAPI + LANGCHAIN + OPENCV + TENSORFLOW + POSTGRESQL + DOCKER + &#160;</text>
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="-1240 0" dur="18s" repeatCount="indefinite"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Outer Card Border -->
+  <rect x="0.5" y="0.5" width="859" height="399" rx="14" fill="none" stroke="#21262d" stroke-width="1"/>
+</svg>
